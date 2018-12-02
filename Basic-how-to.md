@@ -1,4 +1,4 @@
-<h2>How to use</h2>
+<h3>How to use</h3>
 <p>1. Choose Heroes of your desire by clicking the images below. 
   
 ![Hero selection](https://github.com/bishasaurus/Overwatch-Team-Rater/blob/master/screenshots/owtr_hero_select.PNG)
