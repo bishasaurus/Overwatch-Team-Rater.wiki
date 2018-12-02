@@ -1,4 +1,4 @@
-<h2>Register an account and login</h2>
+<h3>Register an account and login</h3>
 
 <p>You can create an account for the site. Your username will be displayed with the teams saved to the table (column reserved for username will be left blank if you haven't logged in when saving team).
   
